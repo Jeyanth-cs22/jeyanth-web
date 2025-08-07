@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html>
+<title>jeyanth CSS</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
+<link rel="stylesheet" href="index.js">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+body, h1,h2,h3,h4,h5,h6 {font-family: "Montserrat", sans-serif}
+.w3-row-padding img {margin-bottom: 12px}
+/* Set the width of the sidebar to 120px */
+.w3-sidebar {width: 120px;background: #222;}
+/* Add a left margin to the "page content" that matches the width of the sidebar (120px) */
+#main {margin-left: 120px}
+/* Remove margins from "page content" on small screens */
+@media only screen and (max-width: 600px) {#main {margin-left: 0}}
+</style>
+<body class="w3-black">
+
+<!-- Icon Bar (Sidebar - hidden on small screens) -->
+<nav class="w3-sidebar w3-container w3-small w3-hide-small w3-center">
+  <!-- Avatar image in top left corner -->
+  <img src="C:\Users\jeyan\Downloads\jeyanth.png" style="width:100%"border-radius:50%">
+  <a href="#home" class="w3-bar-item w3-button w3-padding-large w3-hover-red">
+    <i class="fa fa-home w3-xxlarge"></i>
+    <p>HOME</p>
+  </a>
+  <a href="#about" class="w3-bar-item w3-button w3-padding-large w3-hover-green">
+    <i class="fa fa-user w3-xxlarge"></i>
+    <p>ABOUT</p>
+  </a>
+  <a href="#photos" class="w3-bar-item w3-button w3-padding-large w3-hover-green">
+    <i class="fa fa-eye w3-xxlarge"></i>
+    <p>PHOTOS</p>
+  </a>
+  <a href="#contact" class="w3-bar-item w3-button w3-padding-large w3-hover-red">
+    <i class="fa fa-envelope w3-xxlarge"></i>
+    <p>CONTACT</p>
+  </a>
+</nav>
+
+<!-- Navbar on small screens (Hidden on medium and large screens) -->
+<div class="w3-top w3-hide-large w3-hide-medium" id="myNavbar">
+  <div class="w3-bar w3-black w3-opacity w3-hover-opacity-off w3-center w3-small">
+    <a href="#home" class="w3-bar-item w3-button" style="width:25% !important"><span style="color:red;">HOME</span></a>
+    <a href="#about" class="w3-bar-item w3-button" style="width:25% !important"><span style="color:lightgreen;">ABOUT</span></a>
+    <a href="#photos" class="w3-bar-item w3-button" style="width:25% !important"><span style="color:red;">PHOTOS</span></a>
+    <a href="#contact" class="w3-bar-item w3-button" style="width:25% !important"><span style="color:lightgreen;">CONTACT</span></a>
+  </div> 
+</div>
+
+<!-- Page Content -->
+<div class="w3-padding-large" id="main">
+  <!-- Header/Home -->
+  <header class="w3-container w3-padding-32 w3-center" id="home">
+    <h1 class="w3-jumbo"><span class="w3-hide-small" style="color:lightgreen;">I'm</span> <span style="color:red;">Jeyanth.</span></h1>
+    <p><span style="color:red;">Web</span> <span style="color:lightgreen;">Designer.</span></p>
+    <img src="C:\Users\jeyan\Downloads\jeyanth.png" alt="boy" class="w3-image" width="555" height="1108">
+  </header>
+
+  <!-- About Section -->
+  <div class="w3-content w3-justify w3-text-grey w3-padding-64" id="about">
+    <h2><span style="color:lightgreen;">My</span> <span style="color:white;">Name</span></h2>
+    <hr style="width:200px" class="w3-opacity">
+    <p>I’m Jeyanth, a Computer Science and Engineering student passionate about full‑stack development. I enjoy building clean, responsive front‑end interfaces and developing efficient back‑end systems using Java. My goal is to become a versatile developer capable of creating seamless and user‑friendly web applications.</p>
+
+    <details>
+      <summary>Read more</summary>
+      <p>if you know more about me . Scroll Down</p>
+    </details>
+
+    <h3 class="w3-padding-16 w3-text-light-grey">My Skills</h3>
+
+    <p class="w3-wide" style="color:red;">Web Design</p>
+    <div class="w3-white">
+      <div class="w3-green" style="height:15px;width:65%"></div>
+    </div>
+    <p class="w3-wide" style="color:lightgreen;">Python</p>
+    <div class="w3-white">
+      <div class="w3-red" style="height:15px;width:52%"></div>
+    </div>
+    <p class="w3-wide" style="color:red;">Java</p>
+    <div class="w3-white">
+      <div class="w3-green" style="height:15px;width:52%"></div>
+    </div>
+    <p class="w3-wide" style="color:lightgreen;">HTML</p>
+    <div class="w3-white">
+      <div class="w3-red" style="height:15px;width:52%"></div>
+    </div>
+    <p class="w3-wide" style="color:red;">Front Type</p>
+    <div class="w3-white">
+      <div class="w3-green" style="height:15px;width:70%"></div>
+    </div><br>
+    
+    <div class="w3-row w3-center w3-smile w3-section w3-text-white">
+      <div class="w3-quarter w3-section w3-hover-red">
+        <span class="w3-xlarge">02</span><br>
+        Partners
+      </div>
+      <div class="w3-quarter w3-section w3-text-white w3-hover-green">
+        <span class="w3-xlarge">10+</span><br>
+        Projects Done
+      </div>
+      <div class="w3-quarter w3-section w3-hover-green">
+        <span class="w3-xlarge">12+</span><br>
+        Happy Clients
+      </div>
+      <div class="w3-quarter w3-section w3-hover-red">
+        <span class="w3-xlarge">26+</span><br>
+        Meetings
+      </div>
+    </div>
+
+    <!-- My Services Section -->
+    <h3 class="w3-padding-16 w3-text-light-grey"><span style="color:forestgreen;">My Services</span></h3>
+    <div class="w3-row-padding" style="margin:0 -16px">
+      <div class="w3-half w3-margin-bottom">
+        <ul class="w3-ul w3-white w3-center w3-opacity w3-hover-opacity-off">
+          <li class="w3-white w3-xlarge w3-padding-32"><span style="color:lightgreen;">Basic Level</span></li>
+          <li class="w3-padding-16">Web Design</li>
+          <li class="w3-padding-16">Photography</li>
+          <li class="w3-padding-16">5GB Storage</li>
+          <li class="w3-padding-16">Mail Support</li>
+          <li class="w3-padding-16">
+            <i class="fa fa-premium w3-xxlarge"></i>
+          </li>
+          <li class="w3-light-grey w3-padding-24">
+            <button class="w3-button w3-white w3-padding-large w3-hover-black">Sign Up</button>
+          </li>
+        </ul>
+      </div>
+
+      <div class="w3-half">
+        <ul class="w3-ul w3-white w3-center w3-opacity w3-hover-opacity-off">
+          <li class="w3-white w3-xlarge w3-padding-32"><span style="color:red;">Advanced Level</span></li>
+          <li class="w3-padding-16">Web Design</li>
+          <li class="w3-padding-16">Engineering Tips</li>
+          <li class="w3-padding-16">Mail Support</li>
+          <li class="w3-padding-16">Endless Support</li>
+          <li class="w3-padding-16">
+            <a style="color:lightgreen;"><i class="fa fa-lock w3-xxlarge"></i></a>
+          </li>
+          <li class="w3-light-grey w3-padding-24">
+            <button class="w3-button w3-white w3-padding-large w3-hover-black">Sign Up</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+    
+    <!-- Testimonials -->
+    <br>
+    
+    
+  </div>
+  
+  <!-- Portfolio Section -->
+  <div class="w3-padding-64 w3-content" id="photos">
+    <h2 class="w3-text-light-grey">My Project</h2>
+    <hr style="width:200px" class="w3-opacity">
+
+    <!-- Grid for photos -->
+    <div class="w3-row-padding" style="margin:0 -16px">
+      <div class="w3-half">
+        <img src="C:\Users\jeyan\OneDrive\Pictures\Screenshots\Screenshot 2024-02-27 212418.png" style="width:100%">
+        <img src="C:\Users\jeyan\Downloads\Screenshot_22-7-2025_224540_.jpeg" style="width:100%">
+       
+      </div>
+
+     
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <div class="w3-padding-64 w3-content w3-text-grey" id="contact">
+    <h2 class="w3-text-light-grey">Contact Me</h2>
+    <hr style="width:200px" class="w3-opacity">
+
+    <div class="w3-section">
+      <p><i class="fa fa-map-marker fa-fw w3-text-white w3-xxlarge w3-margin-right"></i> <span style="color:red;">INDIA,</span><span style="color:lightgreen;"> Tamil Nadu,</span><span style="color:red;"> Kanyakumari</span></p>
+      <p><i class="fa fa-phone fa-fw w3-text-white w3-xxlarge w3-margin-right"></i><span style="color:red;"> Phone:</span><span style="color:lightgreen;"> +91 6384358597</span></p>
+      <p><i class="fa fa-whatsapp fa-fw w3-text-white w3-xxlarge w3-margin-right"></i><span style="color:red;"> WhatsApp:</span><span style="color:lightgreen;"> 6381354097</span></p>
+      <p><i class="fa fa-envelope fa-fw w3-text-white w3-xxlarge w3-margin-right"></i><span style="color:red;"> Email:</span><span style="color:lightgreen;"> jeyanthkumaravel@mail.com</span></p>
+    </div><br>
+    <p><span style="color:lavender;">Let's get in touch. Send me a message:</span></p>
+
+  <form name="contactForm" action="/action_page.php" target="_blank" onsubmit="return validateForm()">
+  <p><input class="w3-input w3-padding-16" type="text" placeholder="Name" required name="Name"></p>
+  <p><input class="w3-input w3-padding-16" type="email" placeholder="Email" required name="Email"></p>
+  <p><input class="w3-input w3-padding-16" type="text" placeholder="Subject" required name="Subject"></p>
+  <p><textarea class="w3-input w3-padding-16" placeholder="Message" required name="Message"></textarea></p>
+  <p>
+    <button class="w3-button w3-light-grey w3-padding-large" type="submit">
+      <i class="fa fa-paper-plane"></i> <span style="color:lightgreen;">SEND MESSAGE</span>
+    </button>
+  </p>
+</form>
+
+
+
+
+<script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+<script>
+  (function() {
+    emailjs.init("dp44OEimHzOZdROyp"); // Replace with your EmailJS Public Key
+  })();
+</script>
+    
+
+
+
+
+
+
+<script>
+function validateForm() {
+  const name = document.forms["contactForm"]["Name"].value.trim();
+  const email = document.forms["contactForm"]["Email"].value.trim();
+  const subject = document.forms["contactForm"]["Subject"].value.trim();
+  const message = document.forms["contactForm"]["Message"].value.trim();
+
+  if (!name || !email || !subject || !message) {
+    alert("Please fill out all fields.");
+    return false;
+  }
+
+  alert("Message sent successfully!");
+  return true; // allow form submission
+}
+</script>
+  </div>
+
+
+
+
+  <script>
+document.getElementById("contactForm").addEventListener("submit", function (e) {
+  e.preventDefault(); // Prevent default form submission
+
+  const name = this.name.value.trim();
+  const email = this.email.value.trim();
+  const subject = this.subject.value.trim();
+  const message = this.message.value.trim();
+
+  if (!name || !email || !subject || !message) {
+    alert("Please fill out all fields.");
+    return false;
+  }
+
+  // Send email using EmailJS
+  emailjs.send("service_ho699h3", "template_gg7v35g", {
+    name: name,
+    email: email,
+    subject: subject,
+    message: message
+  })
+  .then(function (response) {
+    alert("Message sent successfully!");
+    document.getElementById("contactForm").reset(); // Clear the form
+  }, function (error) {
+    alert("Failed to send message. Please try again.");
+    console.log("FAILED...", error);
+  });
+
+  return false;
+});
+</script>
+
+
+
+
+  
+  <!-- Footer -->
+  <footer class="w3-content w3-padding-64 w3-skyblue w3-xlarge">
+    <a href="#" style="color:red;" class="fa fa-facebook-official w3-hover-opacity"></a>
+    <a href="#" style="color:lightgreen;" class="fa fa-instagram w3-hover-opacity"></a>
+    <a href="#" style="color:lightgreen;" class="fa fa-twitter w3-hover-opacity"></a>
+    <a href="#" style="color:red;" class="fa fa-linkedin w3-hover-opacity"></a>
+
+    <p class="w3-medium">Powered by <span style="color: skyblue;">K.L.Jeyanth</span></p>
+  </footer>
+</div>
+
+</body>
+</html>
